@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Transparent Pricing | AirO</title>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<script>
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  </script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-logo">A</span><span class="brand-text">AirO</span></a></div></header>
+  
+  <main class="container section">
+    <div class="breadcrumb"><ol><li><a href="../index.html">Home</a></li><li>Pricing</li></ol></div>
+    <h1 class="text-center">Predictable scaling.</h1>
+    <p class="lead text-center" style="margin: 0 auto 4rem;">Only pay for active pipeline throughput.</p>
+    <div class="grid-3">
+      <div class="card"><h3>Starter</h3><p>$49/mo</p></div>
+      <div class="card" style="border-color: #000;"><h3>Scale</h3><p>$199/mo</p></div>
+      <div class="card"><h3>Enterprise</h3><p>Custom</p></div>
+    </div>
+  </main>
+<script src="../assets/logic.js" defer></script>
+</body>
+</html>
